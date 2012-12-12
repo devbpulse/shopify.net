@@ -9,3 +9,5 @@ build/
 _ReSharper.*/
 *.user
 Web.config
+config.bat
+node_modules
